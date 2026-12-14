@@ -1,0 +1,14 @@
+{
+  "name": "paid-in-tokens",
+  "version": "1.0.0",
+  "description": "What a token payment is really worth on Solana: paper value vs what you can actually sell it for. Data by CoinGecko API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "study": "node --env-file=.env scripts/study.js",
+    "selftest": "node scripts/selftest.js"
+  },
+  "engines": { "node": ">=20.6" },
+  "license": "MIT",
+  "private": true
+}

@@ -1,0 +1,2389 @@
+{
+ "startedAt": 1797081236,
+ "finishedAt": 1797081401,
+ "startedJst": "2026-12-12 22:13 JST",
+ "finishedJst": "2026-12-12 22:16 JST",
+ "universe": {
+  "category": "solana-ecosystem",
+  "filter": "Solana-native only (single platform), excludes stablecoins, wrapped/bridged/staked assets, tokenized stocks and anything priced >= $20",
+  "coins": 1000,
+  "mcapBand": [
+   2000000,
+   200000000
+  ],
+  "inBand": 480,
+  "eligible": 137
+ },
+ "method": "Payment sizes $1,000 and $10,000 converted to tokens at the CoinGecko onchain price, then quoted as a sell to USDC on Jupiter (read-only quote, 0.5% slippage setting). Haircut = 1 - USDC out / payment value.",
+ "calls": {
+  "coingecko": 191,
+  "jupiter": 118
+ },
+ "summary": {
+  "tokens": 60,
+  "analyzed": 60,
+  "errors": 0,
+  "median1kHaircut": 0.8,
+  "median10kHaircut": 2.61,
+  "over2pct10k": 34,
+  "over5pct10k": 18,
+  "over10pct10k": 14,
+  "noRoute10k": 5,
+  "medianMcapToLiquidity": 23,
+  "mintAuthorityLive": 11,
+  "freezeAuthorityLive": 4,
+  "medianHold30": -6.1,
+  "down30d": 47,
+  "with30dChange": 56,
+  "bands": [
+   {
+    "label": "$2M-$10M",
+    "tokens": 33,
+    "median10kHaircut": 4.31,
+    "over5": 13,
+    "noRoute": 3
+   },
+   {
+    "label": "$10M-$50M",
+    "tokens": 19,
+    "median10kHaircut": 1.53,
+    "over5": 4,
+    "noRoute": 2
+   },
+   {
+    "label": "$50M-$200M",
+    "tokens": 8,
+    "median10kHaircut": 0.97,
+    "over5": 1,
+    "noRoute": 0
+   }
+  ]
+ },
+ "rows": [
+  {
+   "id": "backpack",
+   "symbol": "BP",
+   "name": "Backpack",
+   "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+   "marketCapUsd": 152857834,
+   "priceUsd": 0.613078491,
+   "totalReserveUsd": 1713208.4353874899,
+   "volume24Usd": 378881.991987918,
+   "pools": 20,
+   "top10Pct": 96.3201,
+   "mcapToLiquidity": 89,
+   "historyDays": 226,
+   "change30d": -27.1,
+   "hold30Median": -16.1,
+   "hold30DownOver25": 23,
+   "mintAuthority": true,
+   "freezeAuthority": true,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 996.34,
+     "haircutPct": 0.37,
+     "route": [
+      "Meteora DLMM",
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 9922.19,
+     "haircutPct": 0.78,
+     "route": [
+      "Meteora DLMM",
+      "Whirlpool",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "collector-crypt",
+   "symbol": "CARDS",
+   "name": "Collector Crypt",
+   "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+   "marketCapUsd": 119554000,
+   "priceUsd": 0.1325424473,
+   "totalReserveUsd": 3919737.622179052,
+   "volume24Usd": 531542.542865483,
+   "pools": 20,
+   "top10Pct": 72.3319,
+   "mcapToLiquidity": 31,
+   "historyDays": 181,
+   "change30d": -31.1,
+   "hold30Median": -11.6,
+   "hold30DownOver25": 37,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 1005.49,
+     "haircutPct": -0.55,
+     "route": [
+      "Meteora DLMM",
+      "BisonFi",
+      "Raydium CLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 10017.63,
+     "haircutPct": -0.18,
+     "route": [
+      "Meteora DLMM",
+      "BisonFi",
+      "Raydium CLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bc-token",
+   "symbol": "BC",
+   "name": "BCGame Coin",
+   "mint": "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
+   "marketCapUsd": 94616418,
+   "priceUsd": 0.02943134705,
+   "totalReserveUsd": 1439350.4693536947,
+   "volume24Usd": 72530.4620290566,
+   "pools": 18,
+   "top10Pct": 82.9368,
+   "mcapToLiquidity": 66,
+   "historyDays": 181,
+   "change30d": -23.6,
+   "hold30Median": 13.4,
+   "hold30DownOver25": 5,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 999.06,
+     "haircutPct": 0.09,
+     "route": [
+      "Raydium CLMM",
+      "Whirlpool",
+      "OpenBook V2"
+     ]
+    },
+    "10000": {
+     "outUsd": 9917.73,
+     "haircutPct": 0.82,
+     "route": [
+      "Raydium CLMM",
+      "Whirlpool",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ozapay",
+   "symbol": "OZA",
+   "name": "Ozapay",
+   "mint": "BNpRagRShfkNd9hg3QRDWuJADH7j187jViNTnHMvhWL5",
+   "marketCapUsd": 87789935,
+   "priceUsd": 0.0967504425,
+   "totalReserveUsd": 22547.46757848999,
+   "volume24Usd": 1617.1314164966,
+   "pools": 2,
+   "top10Pct": 85.7237,
+   "mcapToLiquidity": 3894,
+   "historyDays": 38,
+   "change30d": 27.5,
+   "hold30Median": 37.8,
+   "hold30DownOver25": 0,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 892.92,
+     "haircutPct": 10.71,
+     "route": [
+      "Whirlpool",
+      "OpenBook V2"
+     ]
+    },
+    "10000": {
+     "outUsd": 6349.7,
+     "haircutPct": 36.5,
+     "route": [
+      "Whirlpool",
+      "Meteora DLMM",
+      "Raydium CLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "jito-governance-token",
+   "symbol": "JTO",
+   "name": "Jito",
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "marketCapUsd": 83642713,
+   "priceUsd": 0.1513637907,
+   "totalReserveUsd": 598258.2029212051,
+   "volume24Usd": 75789.5386267196,
+   "pools": 20,
+   "top10Pct": 53.2013,
+   "mcapToLiquidity": 140,
+   "historyDays": 181,
+   "change30d": -52.6,
+   "hold30Median": -20.6,
+   "hold30DownOver25": 44,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 991.92,
+     "haircutPct": 0.81,
+     "route": [
+      "Whirlpool",
+      "JupLend AMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 9744,
+     "haircutPct": 2.56,
+     "route": [
+      "Whirlpool",
+      "JupLend AMM",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "seeker",
+   "symbol": "SKR",
+   "name": "Seeker",
+   "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+   "marketCapUsd": 63081649,
+   "priceUsd": 0.008485361812,
+   "totalReserveUsd": 493150.9444489923,
+   "volume24Usd": 96173.6126224699,
+   "pools": 20,
+   "top10Pct": 61.6301,
+   "mcapToLiquidity": 128,
+   "historyDays": 181,
+   "change30d": -20.6,
+   "hold30Median": -18,
+   "hold30DownOver25": 34,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 987.85,
+     "haircutPct": 1.22,
+     "route": [
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 9785.16,
+     "haircutPct": 2.15,
+     "route": [
+      "Scorch",
+      "Byreal",
+      "Whirlpool"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fartcoin",
+   "symbol": "FARTCOIN",
+   "name": "Fartcoin",
+   "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "marketCapUsd": 54575360,
+   "priceUsd": 0.05475033662,
+   "totalReserveUsd": 4151099.357311465,
+   "volume24Usd": 381978.854957605,
+   "pools": 20,
+   "top10Pct": 32.0763,
+   "mcapToLiquidity": 13,
+   "historyDays": 181,
+   "change30d": -49.9,
+   "hold30Median": -6.2,
+   "hold30DownOver25": 34,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 993.86,
+     "haircutPct": 0.61,
+     "route": [
+      "Raydium",
+      "Meteora DLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 9914.14,
+     "haircutPct": 0.86,
+     "route": [
+      "Raydium",
+      "Scorch",
+      "Byreal",
+      "Whirlpool",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "name": "Jelly-My-Jelly",
+   "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+   "marketCapUsd": 53558321,
+   "priceUsd": 0.05401075983,
+   "totalReserveUsd": 2211057.6809002277,
+   "volume24Usd": 553023.09727822,
+   "pools": 20,
+   "top10Pct": 83.5899,
+   "mcapToLiquidity": 24,
+   "historyDays": 181,
+   "change30d": 32.1,
+   "hold30Median": -4.8,
+   "hold30DownOver25": 7,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 993.94,
+     "haircutPct": 0.61,
+     "route": [
+      "Raydium",
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 9891.64,
+     "haircutPct": 1.08,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Whirlpool",
+      "Byreal"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "name": "STONK",
+   "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "marketCapUsd": 42374250,
+   "priceUsd": 0.05577009881,
+   "totalReserveUsd": 2498714.8042798913,
+   "volume24Usd": 2928285.54465819,
+   "pools": 20,
+   "top10Pct": 21.4675,
+   "mcapToLiquidity": 17,
+   "historyDays": 123,
+   "change30d": 30.1,
+   "hold30Median": -53.5,
+   "hold30DownOver25": 79,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 1002,
+     "haircutPct": -0.2,
+     "route": [
+      "Meteora DLMM",
+      "Whirlpool",
+      "Raydium CLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 9987.4,
+     "haircutPct": 0.13,
+     "route": [
+      "Whirlpool",
+      "Meteora DLMM",
+      "BisonFi",
+      "Raydium CLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "prize-protocol",
+   "symbol": "PRIZE",
+   "name": "Prize Protocol",
+   "mint": "9DPToU6fkfE49vM7LqjjtK6BFfKKuAVrQDaKAnwXSDy9",
+   "marketCapUsd": 39682551,
+   "priceUsd": 0.0006438723988,
+   "totalReserveUsd": 77639.88049761124,
+   "volume24Usd": 109710.552326063,
+   "pools": 2,
+   "top10Pct": 59,
+   "mcapToLiquidity": 511,
+   "historyDays": 181,
+   "change30d": -29,
+   "hold30Median": 0.9,
+   "hold30DownOver25": 19,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 998.86,
+     "haircutPct": 0.11,
+     "route": [
+      "Raydium CLMM",
+      "Whirlpool",
+      "Deriverse"
+     ]
+    },
+    "10000": {
+     "outUsd": 9847.64,
+     "haircutPct": 1.52,
+     "route": [
+      "Raydium CLMM",
+      "Whirlpool",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "unitywallet-token",
+   "symbol": "UNT",
+   "name": "UnityWallet Token",
+   "mint": "UNTyTuyNPhLufn4K4SMsW6BxbvfYEMgQ4qUT9orPapp",
+   "marketCapUsd": 37934643,
+   "priceUsd": 0.05807384664,
+   "totalReserveUsd": 63109.74220139585,
+   "volume24Usd": 316.0355905727,
+   "pools": 9,
+   "top10Pct": 91.574,
+   "mcapToLiquidity": 601,
+   "historyDays": 181,
+   "change30d": -31,
+   "hold30Median": -13.1,
+   "hold30DownOver25": 29,
+   "mintAuthority": false,
+   "freezeAuthority": true,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 960.91,
+     "haircutPct": 3.91,
+     "route": [
+      "Meteora DAMM v2",
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 7888.41,
+     "haircutPct": 21.12,
+     "route": [
+      "Meteora DAMM v2",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "book-of-meme",
+   "symbol": "BOME",
+   "name": "BOOK OF MEME",
+   "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+   "marketCapUsd": 27670614,
+   "priceUsd": 0.0004003988854,
+   "totalReserveUsd": 4055287.924441989,
+   "volume24Usd": 490602.246057909,
+   "pools": 20,
+   "top10Pct": 70.0927,
+   "mcapToLiquidity": 7,
+   "historyDays": 181,
+   "change30d": -29,
+   "hold30Median": -1.6,
+   "hold30DownOver25": 30,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 999.17,
+     "haircutPct": 0.08,
+     "route": [
+      "Raydium",
+      "Meteora DLMM",
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 9969.08,
+     "haircutPct": 0.31,
+     "route": [
+      "Raydium",
+      "Whirlpool",
+      "BisonFi",
+      "Scorch",
+      "Byreal"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nyc-token",
+   "symbol": "NYC",
+   "name": "NYC",
+   "mint": "Ho5fkxk9uqUuVN5kt7TUFacduWCpKPAuYkM9HD3KAXA2",
+   "marketCapUsd": 25379877,
+   "priceUsd": 0.08485701747,
+   "totalReserveUsd": 69820.34748659359,
+   "volume24Usd": 0,
+   "pools": 20,
+   "top10Pct": 99.9948,
+   "mcapToLiquidity": 364,
+   "historyDays": 328,
+   "change30d": null,
+   "hold30Median": -0.1,
+   "hold30DownOver25": 22,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 997.7,
+     "haircutPct": 0.23,
+     "route": [
+      "Meteora DLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 9962.76,
+     "haircutPct": 0.37,
+     "route": [
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "popcat",
+   "symbol": "POPCAT",
+   "name": "Popcat",
+   "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "marketCapUsd": 23911979,
+   "priceUsd": 0.0244784652,
+   "totalReserveUsd": 4097103.544118446,
+   "volume24Usd": 194236.359726913,
+   "pools": 20,
+   "top10Pct": 42.3049,
+   "mcapToLiquidity": 6,
+   "historyDays": 181,
+   "change30d": -23.6,
+   "hold30Median": -5.7,
+   "hold30DownOver25": 25,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 993.33,
+     "haircutPct": 0.67,
+     "route": [
+      "Raydium",
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 9862.88,
+     "haircutPct": 1.37,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Whirlpool"
+     ]
+    }
+   }
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "name": "Zerebro",
+   "mint": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+   "marketCapUsd": 22587895,
+   "priceUsd": 0.0225238828,
+   "totalReserveUsd": 1467906.596582566,
+   "volume24Usd": 250394.143238219,
+   "pools": 20,
+   "top10Pct": 75.3021,
+   "mcapToLiquidity": 15,
+   "historyDays": 181,
+   "change30d": -2.4,
+   "hold30Median": -12.3,
+   "hold30DownOver25": 14,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 998.43,
+     "haircutPct": 0.16,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Scorch",
+      "Deriverse"
+     ]
+    },
+    "10000": {
+     "outUsd": 9895.62,
+     "haircutPct": 1.04,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Deriverse",
+      "Whirlpool"
+     ]
+    }
+   }
+  },
+  {
+   "id": "alchemist-ai",
+   "symbol": "ALCH",
+   "name": "Alchemist AI",
+   "mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+   "marketCapUsd": 21743160,
+   "priceUsd": 0.02167584384,
+   "totalReserveUsd": 1000376.4616273876,
+   "volume24Usd": 135233.131275955,
+   "pools": 20,
+   "top10Pct": 90.7084,
+   "mcapToLiquidity": 22,
+   "historyDays": 181,
+   "change30d": -32.8,
+   "hold30Median": -18.7,
+   "hold30DownOver25": 39,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 998.58,
+     "haircutPct": 0.14,
+     "route": [
+      "Raydium",
+      "Meteora DLMM",
+      "BisonFi",
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 9877.57,
+     "haircutPct": 1.22,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Whirlpool",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "troll-2",
+   "symbol": "TROLL",
+   "name": "TROLL",
+   "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "marketCapUsd": 19554407,
+   "priceUsd": 0.01959097384,
+   "totalReserveUsd": 1043089.1259832777,
+   "volume24Usd": 240819.960344712,
+   "pools": 20,
+   "top10Pct": 30.351,
+   "mcapToLiquidity": 19,
+   "historyDays": 181,
+   "change30d": -27.8,
+   "hold30Median": -24.3,
+   "hold30DownOver25": 48,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 998.61,
+     "haircutPct": 0.14,
+     "route": [
+      "Pump.fun Amm",
+      "Meteora DLMM",
+      "BisonFi",
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "outUsd": 9896.01,
+     "haircutPct": 1.04,
+     "route": [
+      "Meteora DLMM",
+      "Pump.fun Amm",
+      "BisonFi",
+      "Whirlpool"
+     ]
+    }
+   }
+  },
+  {
+   "id": "magic-eden",
+   "symbol": "ME",
+   "name": "Magic Eden",
+   "mint": "MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u",
+   "marketCapUsd": 17564411,
+   "priceUsd": 0.0274382841,
+   "totalReserveUsd": 514554.6630187869,
+   "volume24Usd": 18080.5688721885,
+   "pools": 20,
+   "top10Pct": 70.7458,
+   "mcapToLiquidity": 34,
+   "historyDays": 444,
+   "change30d": -35.4,
+   "hold30Median": -2.2,
+   "hold30DownOver25": 29,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 987.07,
+     "haircutPct": 1.29,
+     "route": [
+      "Raydium CLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 8814.87,
+     "haircutPct": 11.85,
+     "route": [
+      "Raydium CLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "credible-finance",
+   "symbol": "CRED",
+   "name": "Credible Finance",
+   "mint": "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta",
+   "marketCapUsd": 15921371,
+   "priceUsd": 0.7057968533,
+   "totalReserveUsd": 1546084.507572774,
+   "volume24Usd": 5714.1767823074,
+   "pools": 20,
+   "top10Pct": 73.0739,
+   "mcapToLiquidity": 10,
+   "historyDays": 149,
+   "change30d": -12.1,
+   "hold30Median": 2.3,
+   "hold30DownOver25": 2,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 990.02,
+     "haircutPct": 1,
+     "route": [
+      "MetaDAO"
+     ]
+    },
+    "10000": {
+     "outUsd": 9847.15,
+     "haircutPct": 1.53,
+     "route": [
+      "MetaDAO",
+      "Meteora DAMM v2",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qkacoin",
+   "symbol": "QKA",
+   "name": "Qkacoin",
+   "mint": "mtQ5jWgCqrgBiSut29b4HV19RkMBGA6vidwTMqhNmyy",
+   "marketCapUsd": 14554889,
+   "priceUsd": null,
+   "totalReserveUsd": 0.7120992672960992,
+   "volume24Usd": 0,
+   "pools": 1,
+   "top10Pct": 40.1213,
+   "mcapToLiquidity": 20439410,
+   "historyDays": 439,
+   "change30d": null,
+   "hold30Median": null,
+   "hold30DownOver25": null,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "error": "No onchain USD price (no usable Solana pool)"
+    },
+    "10000": {
+     "error": "No onchain USD price (no usable Solana pool)"
+    }
+   }
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "name": "Kled AI",
+   "mint": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
+   "marketCapUsd": 12604069,
+   "priceUsd": 0.01269448372,
+   "totalReserveUsd": 415013.1062360679,
+   "volume24Usd": 195092.520880834,
+   "pools": 20,
+   "top10Pct": 23.5498,
+   "mcapToLiquidity": 30,
+   "historyDays": 181,
+   "change30d": 30.4,
+   "hold30Median": -5,
+   "hold30DownOver25": 19,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 999.49,
+     "haircutPct": 0.05,
+     "route": [
+      "Meteora DLMM",
+      "BisonFi",
+      "Deriverse"
+     ]
+    },
+    "10000": {
+     "outUsd": 9801.81,
+     "haircutPct": 1.98,
+     "route": [
+      "Meteora DLMM",
+      "Meteora",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "act-i-the-ai-prophecy",
+   "symbol": "ACT",
+   "name": "Act I The AI Prophecy",
+   "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+   "marketCapUsd": 11761531,
+   "priceUsd": 0.01235379424,
+   "totalReserveUsd": 739084.4026123262,
+   "volume24Usd": 169926.413324891,
+   "pools": 20,
+   "top10Pct": 80.7723,
+   "mcapToLiquidity": 16,
+   "historyDays": 181,
+   "change30d": 35.9,
+   "hold30Median": -0.6,
+   "hold30DownOver25": 3,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 998.83,
+     "haircutPct": 0.12,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Deriverse"
+     ]
+    },
+    "10000": {
+     "outUsd": 9844.46,
+     "haircutPct": 1.56,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Scorch",
+      "Byreal"
+     ]
+    }
+   }
+  },
+  {
+   "id": "gigachad-2",
+   "symbol": "GIGA",
+   "name": "Gigachad",
+   "mint": "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+   "marketCapUsd": 11029573,
+   "priceUsd": 0.001151967379,
+   "totalReserveUsd": 1168360.0349089599,
+   "volume24Usd": 69769.081920664,
+   "pools": 20,
+   "top10Pct": 37.9158,
+   "mcapToLiquidity": 9,
+   "historyDays": 181,
+   "change30d": -26.5,
+   "hold30Median": -15,
+   "hold30DownOver25": 14,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 997.29,
+     "haircutPct": 0.27,
+     "route": [
+      "Raydium",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9780.73,
+     "haircutPct": 2.19,
+     "route": [
+      "Meteora DLMM",
+      "Whirlpool",
+      "Raydium",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "catwifhat-2",
+   "symbol": "$CWIF",
+   "name": "catwifhat",
+   "mint": "7atgF8KQo4wJrD5ATGX7t1V2zVvykPJbFfNeVf1icFv1",
+   "marketCapUsd": 10694629,
+   "priceUsd": 1.091604352e-8,
+   "totalReserveUsd": 110080.4237063947,
+   "volume24Usd": 801.1905538415,
+   "pools": 20,
+   "top10Pct": 1.3697,
+   "mcapToLiquidity": 97,
+   "historyDays": 181,
+   "change30d": -13,
+   "hold30Median": -9.9,
+   "hold30DownOver25": 30,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 904.32,
+     "haircutPct": 9.57,
+     "route": [
+      "FluxBeam",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 8364.88,
+     "haircutPct": 16.35,
+     "route": [
+      "FluxBeam",
+      "BisonFi",
+      "OpenBook V2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tensor",
+   "symbol": "TNSR",
+   "name": "Tensor",
+   "mint": "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6",
+   "marketCapUsd": 10663180,
+   "priceUsd": 0.01464400852,
+   "totalReserveUsd": 62559.033339983434,
+   "volume24Usd": 663.90756325798,
+   "pools": 20,
+   "top10Pct": 75.0729,
+   "mcapToLiquidity": 170,
+   "historyDays": 181,
+   "change30d": -41.7,
+   "hold30Median": -4.9,
+   "hold30DownOver25": 32,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "error": "The token TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6 is not tradable"
+    },
+    "10000": {
+     "error": "No routes found"
+    }
+   }
+  },
+  {
+   "id": "idlemine",
+   "symbol": "IDLE",
+   "name": "IdleMine",
+   "mint": "BjcRmwm8e25RgjkyaFE56fc7bxRgGPw96JUkXRJFEroT",
+   "marketCapUsd": 10201966,
+   "priceUsd": 0.001021992298,
+   "totalReserveUsd": 152040.87288900782,
+   "volume24Usd": 77615.0183039815,
+   "pools": 20,
+   "top10Pct": 81.1372,
+   "mcapToLiquidity": 67,
+   "historyDays": 181,
+   "change30d": -29.3,
+   "hold30Median": -2.1,
+   "hold30DownOver25": 15,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 990.44,
+     "haircutPct": 0.96,
+     "route": [
+      "Raydium CLMM",
+      "GoonFi V2",
+      "Raydium CP",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9541.35,
+     "haircutPct": 4.59,
+     "route": [
+      "Raydium CP",
+      "BisonFi",
+      "Raydium CLMM",
+      "Whirlpool"
+     ]
+    }
+   }
+  },
+  {
+   "id": "perle",
+   "symbol": "PRL",
+   "name": "Perle",
+   "mint": "PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs",
+   "marketCapUsd": 10013524,
+   "priceUsd": 0.0571419788,
+   "totalReserveUsd": 5876.923040119299,
+   "volume24Usd": 979.9317750757,
+   "pools": 14,
+   "top10Pct": 95.6228,
+   "mcapToLiquidity": 1704,
+   "historyDays": 181,
+   "change30d": -21.3,
+   "hold30Median": -21.3,
+   "hold30DownOver25": 42,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 813.11,
+     "haircutPct": 18.69,
+     "route": [
+      "Raydium CLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 3111.95,
+     "haircutPct": 68.88,
+     "route": [
+      "Raydium CLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "goatseus-maximus",
+   "symbol": "GOAT",
+   "name": "Goatseus Maximus",
+   "mint": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
+   "marketCapUsd": 9716099,
+   "priceUsd": 0.009748310217,
+   "totalReserveUsd": 1341802.680256044,
+   "volume24Usd": 23750.1905225294,
+   "pools": 20,
+   "top10Pct": 49.923,
+   "mcapToLiquidity": 7,
+   "historyDays": 181,
+   "change30d": -19.1,
+   "hold30Median": -1.8,
+   "hold30DownOver25": 15,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 992.78,
+     "haircutPct": 0.72,
+     "route": [
+      "Raydium",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9738.72,
+     "haircutPct": 2.61,
+     "route": [
+      "Raydium",
+      "Whirlpool",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "marinade",
+   "symbol": "MNDE",
+   "name": "Marinade",
+   "mint": "MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+   "marketCapUsd": 9399213,
+   "priceUsd": 0.01712062805,
+   "totalReserveUsd": 497577.5284690077,
+   "volume24Usd": 18233.8175875305,
+   "pools": 20,
+   "top10Pct": 71.649,
+   "mcapToLiquidity": 19,
+   "historyDays": 181,
+   "change30d": -20.9,
+   "hold30Median": 0.5,
+   "hold30DownOver25": 6,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 997.42,
+     "haircutPct": 0.26,
+     "route": [
+      "Whirlpool",
+      "Orca V2",
+      "Raydium CLMM",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 9909.24,
+     "haircutPct": 0.91,
+     "route": [
+      "Orca V2",
+      "Raydium CLMM",
+      "Whirlpool",
+      "BisonFi",
+      "Deriverse"
+     ]
+    }
+   }
+  },
+  {
+   "id": "griffain",
+   "symbol": "GRIFFAIN",
+   "name": "GRIFFAIN",
+   "mint": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+   "marketCapUsd": 8466398,
+   "priceUsd": 0.008515970876,
+   "totalReserveUsd": 888094.7449408983,
+   "volume24Usd": 125359.807633567,
+   "pools": 20,
+   "top10Pct": 52.3347,
+   "mcapToLiquidity": 10,
+   "historyDays": 181,
+   "change30d": -12.9,
+   "hold30Median": -0.1,
+   "hold30DownOver25": 21,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 993.42,
+     "haircutPct": 0.66,
+     "route": [
+      "Raydium",
+      "Whirlpool",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 9776.33,
+     "haircutPct": 2.24,
+     "route": [
+      "Raydium",
+      "Whirlpool",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "save",
+   "symbol": "SAVE",
+   "name": "Save",
+   "mint": "SAVEaeeqeXNKYb4Lyx28DkUms5gyZ76vGa6fCfdzWfK",
+   "marketCapUsd": 7468406,
+   "priceUsd": 0.1501731674,
+   "totalReserveUsd": 28432.479236447005,
+   "volume24Usd": 0,
+   "pools": 12,
+   "top10Pct": 82.728,
+   "mcapToLiquidity": 263,
+   "historyDays": 217,
+   "change30d": -8.7,
+   "hold30Median": -8.4,
+   "hold30DownOver25": 3,
+   "mintAuthority": true,
+   "freezeAuthority": true,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 944.65,
+     "haircutPct": 5.53,
+     "route": [
+      "Raydium CP"
+     ]
+    },
+    "10000": {
+     "outUsd": 6808.36,
+     "haircutPct": 31.92,
+     "route": [
+      "Raydium CP",
+      "Raydium CLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "solayer",
+   "symbol": "LAYER",
+   "name": "Solayer",
+   "mint": "LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc",
+   "marketCapUsd": 7194485,
+   "priceUsd": 0.03419708219,
+   "totalReserveUsd": 53859.5903456942,
+   "volume24Usd": 335.347455964002,
+   "pools": 20,
+   "top10Pct": 80.2016,
+   "mcapToLiquidity": 134,
+   "historyDays": 28,
+   "change30d": null,
+   "hold30Median": null,
+   "hold30DownOver25": null,
+   "mintAuthority": true,
+   "freezeAuthority": true,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 884.7,
+     "haircutPct": 11.53,
+     "route": [
+      "Whirlpool",
+      "BisonFi",
+      "Raydium CLMM"
+     ]
+    },
+    "10000": {
+     "error": "The route plan does not consume all the amount, please lower your amount"
+    }
+   }
+  },
+  {
+   "id": "bertram-the-pomeranian",
+   "symbol": "BERT",
+   "name": "Bertram The Pomeranian",
+   "mint": "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump",
+   "marketCapUsd": 7090824,
+   "priceUsd": 0.007306036481,
+   "totalReserveUsd": 379373.2562520492,
+   "volume24Usd": 21073.3600342117,
+   "pools": 20,
+   "top10Pct": 30.1654,
+   "mcapToLiquidity": 19,
+   "historyDays": 181,
+   "change30d": -16,
+   "hold30Median": -19.2,
+   "hold30DownOver25": 33,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 996.27,
+     "haircutPct": 0.37,
+     "route": [
+      "Raydium",
+      "Meteora",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9677.86,
+     "haircutPct": 3.22,
+     "route": [
+      "Meteora",
+      "Raydium",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "vine",
+   "symbol": "VINE",
+   "name": "Vine",
+   "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "marketCapUsd": 6838516,
+   "priceUsd": 0.006863682511,
+   "totalReserveUsd": 836868.0841936512,
+   "volume24Usd": 110468.463835383,
+   "pools": 20,
+   "top10Pct": 42.0965,
+   "mcapToLiquidity": 8,
+   "historyDays": 181,
+   "change30d": 29.7,
+   "hold30Median": -7.2,
+   "hold30DownOver25": 11,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 993.14,
+     "haircutPct": 0.69,
+     "route": [
+      "Raydium",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9781.69,
+     "haircutPct": 2.18,
+     "route": [
+      "Meteora DLMM",
+      "Raydium",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "access-protocol",
+   "symbol": "ACS",
+   "name": "Access Protocol",
+   "mint": "5MAYDfq5yxtudAhtfyuMBuHZjgAbaS9tbEyEQYAhDS5y",
+   "marketCapUsd": 6576610,
+   "priceUsd": 0.0001110685334,
+   "totalReserveUsd": 3457.4451262792422,
+   "volume24Usd": 573.2657306852,
+   "pools": 20,
+   "top10Pct": 70.1307,
+   "mcapToLiquidity": 1902,
+   "historyDays": 181,
+   "change30d": -11.4,
+   "hold30Median": -3.3,
+   "hold30DownOver25": 0,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 730.03,
+     "haircutPct": 27,
+     "route": [
+      "Whirlpool",
+      "BisonFi",
+      "Raydium CLMM",
+      "Deriverse"
+     ]
+    },
+    "10000": {
+     "error": "No routes found"
+    }
+   }
+  },
+  {
+   "id": "swarms",
+   "symbol": "SWARMS",
+   "name": "Swarms",
+   "mint": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+   "marketCapUsd": 6450840,
+   "priceUsd": 0.006417649156,
+   "totalReserveUsd": 857444.1909607116,
+   "volume24Usd": 137438.900823272,
+   "pools": 20,
+   "top10Pct": 66.866,
+   "mcapToLiquidity": 8,
+   "historyDays": 181,
+   "change30d": -3.7,
+   "hold30Median": -1.8,
+   "hold30DownOver25": 4,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 993.84,
+     "haircutPct": 0.62,
+     "route": [
+      "Raydium",
+      "Meteora DLMM",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9771.36,
+     "haircutPct": 2.29,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "slerf",
+   "symbol": "SLERF",
+   "name": "Slerf [OLD]",
+   "mint": "7BgBvyjrZX1YKz4oh9mjb8ZScatkkwb8DzFx7LoiVkM3",
+   "marketCapUsd": 5654575,
+   "priceUsd": 0.01135208783,
+   "totalReserveUsd": 5811642.376071376,
+   "volume24Usd": 28.1821351221,
+   "pools": 20,
+   "top10Pct": 94.7855,
+   "mcapToLiquidity": 1,
+   "historyDays": 181,
+   "change30d": -28.5,
+   "hold30Median": 1.8,
+   "hold30DownOver25": 19,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 995.44,
+     "haircutPct": 0.46,
+     "route": [
+      "Raydium",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9936,
+     "haircutPct": 0.64,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "smolecoin",
+   "symbol": "SMOLE",
+   "name": "smolecoin",
+   "mint": "9Ttyez3xiruyj6cqaR495hbBkJU6SUWdV6AmQ9MvbyyS",
+   "marketCapUsd": 5009412,
+   "priceUsd": 0.00001193113852,
+   "totalReserveUsd": 4800827.14625425,
+   "volume24Usd": 120.3684396593,
+   "pools": 20,
+   "top10Pct": 97.122,
+   "mcapToLiquidity": 1,
+   "historyDays": 181,
+   "change30d": -28.4,
+   "hold30Median": 0.7,
+   "hold30DownOver25": 19,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 999.89,
+     "haircutPct": 0.01,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    },
+    "10000": {
+     "outUsd": 9979.74,
+     "haircutPct": 0.2,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "blackcoin-3",
+   "symbol": "BLACKCOIN",
+   "name": "BLACKCOIN",
+   "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
+   "marketCapUsd": 4796855,
+   "priceUsd": 0.004798638499,
+   "totalReserveUsd": 74691.81010716548,
+   "volume24Usd": 7884.5016244472,
+   "pools": 4,
+   "top10Pct": 57.7877,
+   "mcapToLiquidity": 64,
+   "historyDays": 181,
+   "change30d": -20.9,
+   "hold30Median": 24.7,
+   "hold30DownOver25": 7,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 979.39,
+     "haircutPct": 2.06,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 8719.14,
+     "haircutPct": 12.81,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "wolf-2",
+   "symbol": "WOLF",
+   "name": "WOLF",
+   "mint": "BTr5SwWSKPBrdUzboi2SVr1QvSjmh1caCYUkxsxLpump",
+   "marketCapUsd": 4594067,
+   "priceUsd": 0.004595955824,
+   "totalReserveUsd": 259970.34391434633,
+   "volume24Usd": 99.5553604404,
+   "pools": 20,
+   "top10Pct": 48.4017,
+   "mcapToLiquidity": 18,
+   "historyDays": 181,
+   "change30d": -27.4,
+   "hold30Median": -8.4,
+   "hold30DownOver25": 32,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 995.53,
+     "haircutPct": 0.45,
+     "route": [
+      "Raydium CLMM",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9720.73,
+     "haircutPct": 2.79,
+     "route": [
+      "Raydium CLMM",
+      "Raydium",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "solomon",
+   "symbol": "SOLO",
+   "name": "Solomon",
+   "mint": "SoLo9oxzLDpcq1dpqAgMwgce5WqkRDtNXK7EPnbmeta",
+   "marketCapUsd": 4484055,
+   "priceUsd": 0.4243413135,
+   "totalReserveUsd": 1215618.1884621498,
+   "volume24Usd": 5216.2319463798,
+   "pools": 20,
+   "top10Pct": 80.1518,
+   "mcapToLiquidity": 4,
+   "historyDays": 181,
+   "change30d": -23.7,
+   "hold30Median": -1.4,
+   "hold30DownOver25": 19,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 1000.47,
+     "haircutPct": -0.05,
+     "route": [
+      "Raydium CP",
+      "Raydium CLMM",
+      "MetaDAO",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9926.92,
+     "haircutPct": 0.73,
+     "route": [
+      "MetaDAO",
+      "Raydium CP",
+      "Raydium CLMM",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "unicorn-fart-dust",
+   "symbol": "UFD",
+   "name": "Unicorn Fart Dust",
+   "mint": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
+   "marketCapUsd": 4141057,
+   "priceUsd": 0.00406197701,
+   "totalReserveUsd": 712604.5130371554,
+   "volume24Usd": 4691.6513274697,
+   "pools": 20,
+   "top10Pct": 30.1217,
+   "mcapToLiquidity": 6,
+   "historyDays": 181,
+   "change30d": -22.2,
+   "hold30Median": -22.9,
+   "hold30DownOver25": 40,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 991.69,
+     "haircutPct": 0.83,
+     "route": [
+      "Raydium",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9651.38,
+     "haircutPct": 3.49,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "etchy",
+   "symbol": "ETCHY",
+   "name": "Etchy",
+   "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+   "marketCapUsd": 4004686,
+   "priceUsd": 0.004870418381,
+   "totalReserveUsd": 142631.28003867305,
+   "volume24Usd": 892075.040657851,
+   "pools": 20,
+   "top10Pct": 46.3918,
+   "mcapToLiquidity": 28,
+   "historyDays": 23,
+   "change30d": null,
+   "hold30Median": null,
+   "hold30DownOver25": null,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 976.29,
+     "haircutPct": 2.37,
+     "route": [
+      "Meteora DLMM",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9340.08,
+     "haircutPct": 6.6,
+     "route": [
+      "Meteora DAMM v2",
+      "Whirlpool",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "parcl",
+   "symbol": "PRCL",
+   "name": "Parcl",
+   "mint": "4LLbsb5ReP3yEtYzmXewyGjcir5uXtKFURtaEUVC2AHs",
+   "marketCapUsd": 3729216,
+   "priceUsd": 0.004093733069,
+   "totalReserveUsd": 120453.29399487439,
+   "volume24Usd": 5100.8976814699,
+   "pools": 20,
+   "top10Pct": 46.9397,
+   "mcapToLiquidity": 31,
+   "historyDays": 181,
+   "change30d": -27.2,
+   "hold30Median": -7.7,
+   "hold30DownOver25": 13,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 839.84,
+     "haircutPct": 16.02,
+     "route": [
+      "Whirlpool"
+     ]
+    },
+    "10000": {
+     "error": "No routes found"
+    }
+   }
+  },
+  {
+   "id": "aism-faith-token",
+   "symbol": "AISM",
+   "name": "AISM FAITH TOKEN",
+   "mint": "9ZFfZwZDfoSqj7HFD7BNGy57XVNkd1BR2UrNYKsnpump",
+   "marketCapUsd": 3678826,
+   "priceUsd": 0.003704882873,
+   "totalReserveUsd": 63954.87511879269,
+   "volume24Usd": 0,
+   "pools": 2,
+   "top10Pct": 27.5531,
+   "mcapToLiquidity": 58,
+   "historyDays": 192,
+   "change30d": -31.4,
+   "hold30Median": -1.3,
+   "hold30DownOver25": 23,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 945.05,
+     "haircutPct": 5.49,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 8304.55,
+     "haircutPct": 16.95,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "solcasino-token",
+   "symbol": "SCS",
+   "name": "Solcasino Token",
+   "mint": "SCSuPPNUSypLBsV4darsrYNg4ANPgaGhKhsA3GmMyjz",
+   "marketCapUsd": 3543537,
+   "priceUsd": 0.001157140151,
+   "totalReserveUsd": 168029.3445911172,
+   "volume24Usd": 1407.6638616954,
+   "pools": 20,
+   "top10Pct": 88.0759,
+   "mcapToLiquidity": 21,
+   "historyDays": 191,
+   "change30d": -20.9,
+   "hold30Median": 5.4,
+   "hold30DownOver25": 2,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 980.57,
+     "haircutPct": 1.94,
+     "route": [
+      "Meteora DLMM",
+      "Raydium",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9676.3,
+     "haircutPct": 3.24,
+     "route": [
+      "Meteora DLMM",
+      "Raydium",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "baton-3",
+   "symbol": "BATON",
+   "name": "baton",
+   "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+   "marketCapUsd": 3463409,
+   "priceUsd": 0.003593556542,
+   "totalReserveUsd": 232346.60105640825,
+   "volume24Usd": 88764.2551119166,
+   "pools": 20,
+   "top10Pct": 19.8518,
+   "mcapToLiquidity": 15,
+   "historyDays": 90,
+   "change30d": -13.9,
+   "hold30Median": -24.7,
+   "hold30DownOver25": 50,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 992.96,
+     "haircutPct": 0.7,
+     "route": [
+      "Meteora DLMM",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9542.16,
+     "haircutPct": 4.58,
+     "route": [
+      "Pump.fun Amm",
+      "Whirlpool",
+      "Meteora DLMM",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "xeriscoin",
+   "symbol": "XERIS",
+   "name": "XerisCoin",
+   "mint": "9ezFthWrDUpSSeMdpLW6SDD9TJigHdc4AuQ5QN5bpump",
+   "marketCapUsd": 3323047,
+   "priceUsd": 0.00337918405,
+   "totalReserveUsd": 81286.29273709419,
+   "volume24Usd": 14895.8687236883,
+   "pools": 12,
+   "top10Pct": 77.4797,
+   "mcapToLiquidity": 41,
+   "historyDays": 181,
+   "change30d": 21.5,
+   "hold30Median": 4.3,
+   "hold30DownOver25": 1,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 985.13,
+     "haircutPct": 1.49,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 8876.06,
+     "haircutPct": 11.24,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "bankroll-2",
+   "symbol": "BANKROLL",
+   "name": "Bankroll",
+   "mint": "B32ocrADBEo1XHsGVnxqP81SaK2NiZkQmmAoTnmT8Ybu",
+   "marketCapUsd": 3236009,
+   "priceUsd": 0.003235511466,
+   "totalReserveUsd": 95774.33942143705,
+   "volume24Usd": 3083.19196139228,
+   "pools": 9,
+   "top10Pct": 46.2512,
+   "mcapToLiquidity": 34,
+   "historyDays": 70,
+   "change30d": -12.3,
+   "hold30Median": -15.8,
+   "hold30DownOver25": 45,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 986.63,
+     "haircutPct": 1.34,
+     "route": [
+      "Raydium CP"
+     ]
+    },
+    "10000": {
+     "outUsd": 9016.42,
+     "haircutPct": 9.84,
+     "route": [
+      "Raydium CP",
+      "Meteora DAMM v2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "umbra",
+   "symbol": "UMBRA",
+   "name": "Umbra",
+   "mint": "PRVT6TB7uss3FrUd2D9xs2zqDBsa3GbMJMwCQsgmeta",
+   "marketCapUsd": 3136836,
+   "priceUsd": 0.2256396006,
+   "totalReserveUsd": 576829.7156496231,
+   "volume24Usd": 14420.2166406284,
+   "pools": 20,
+   "top10Pct": 72.3902,
+   "mcapToLiquidity": 5,
+   "historyDays": 181,
+   "change30d": -60.3,
+   "hold30Median": -15.3,
+   "hold30DownOver25": 38,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 997.2,
+     "haircutPct": 0.28,
+     "route": [
+      "MetaDAO"
+     ]
+    },
+    "10000": {
+     "outUsd": 9803.29,
+     "haircutPct": 1.97,
+     "route": [
+      "MetaDAO"
+     ]
+    }
+   }
+  },
+  {
+   "id": "punch-2",
+   "symbol": "PUNCH",
+   "name": "パンチ (Punch)",
+   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "marketCapUsd": 2921878,
+   "priceUsd": 0.0028453219,
+   "totalReserveUsd": 326737.5524990887,
+   "volume24Usd": 9042774.13472348,
+   "pools": 20,
+   "top10Pct": 16.26,
+   "mcapToLiquidity": 9,
+   "historyDays": 181,
+   "change30d": 1327.7,
+   "hold30Median": -27.7,
+   "hold30DownOver25": 58,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 990.31,
+     "haircutPct": 0.97,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9596.98,
+     "haircutPct": 4.03,
+     "route": [
+      "Pump.fun Amm",
+      "Meteora DLMM",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "giveback",
+   "symbol": "GBACK",
+   "name": "GIVEBACK",
+   "mint": "Fh7mLxtPAysdvHcMcJ37A3vc6WvBVh7JVDwxmwk6pump",
+   "marketCapUsd": 2913187,
+   "priceUsd": 0.002928929656,
+   "totalReserveUsd": 62973.12925559638,
+   "volume24Usd": 7023.7685969451,
+   "pools": 9,
+   "top10Pct": 23.6863,
+   "mcapToLiquidity": 46,
+   "historyDays": 181,
+   "change30d": -18.3,
+   "hold30Median": -6.1,
+   "hold30DownOver25": 32,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 978.47,
+     "haircutPct": 2.15,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi",
+      "Deriverse"
+     ]
+    },
+    "10000": {
+     "outUsd": 8561.3,
+     "haircutPct": 14.39,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi",
+      "Deriverse"
+     ]
+    }
+   }
+  },
+  {
+   "id": "purple-pepe",
+   "symbol": "PURPE",
+   "name": "PURPLE PEPE",
+   "mint": "HBoNJ5v8g71s2boRivrHnfSB5MVPLDHHyVjruPfhGkvL",
+   "marketCapUsd": 2838716,
+   "priceUsd": 0.000006759479918,
+   "totalReserveUsd": 147952.61840731633,
+   "volume24Usd": 6035.7463640391,
+   "pools": 20,
+   "top10Pct": 13.9007,
+   "mcapToLiquidity": 19,
+   "historyDays": 181,
+   "change30d": -20.3,
+   "hold30Median": -20,
+   "hold30DownOver25": 27,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 986.93,
+     "haircutPct": 1.31,
+     "route": [
+      "Raydium CP",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9269.76,
+     "haircutPct": 7.3,
+     "route": [
+      "Meteora DLMM",
+      "Raydium CP",
+      "BisonFi",
+      "Deriverse"
+     ]
+    }
+   }
+  },
+  {
+   "id": "daddy-tate",
+   "symbol": "DADDY",
+   "name": "Daddy Tate",
+   "mint": "4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump",
+   "marketCapUsd": 2648105,
+   "priceUsd": 0.004421909222,
+   "totalReserveUsd": 281030.6052695188,
+   "volume24Usd": 6023.487302584,
+   "pools": 20,
+   "top10Pct": 18.6467,
+   "mcapToLiquidity": 9,
+   "historyDays": 181,
+   "change30d": -13.9,
+   "hold30Median": -22.6,
+   "hold30DownOver25": 43,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 992.11,
+     "haircutPct": 0.79,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Deriverse"
+     ]
+    },
+    "10000": {
+     "outUsd": 9529,
+     "haircutPct": 4.71,
+     "route": [
+      "Raydium",
+      "BisonFi",
+      "Deriverse"
+     ]
+    }
+   }
+  },
+  {
+   "id": "avici",
+   "symbol": "AVICI",
+   "name": "Avici",
+   "mint": "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta",
+   "marketCapUsd": 2583110,
+   "priceUsd": 0.201397198,
+   "totalReserveUsd": 642354.5154598373,
+   "volume24Usd": 18309.3024362405,
+   "pools": 20,
+   "top10Pct": 50.6646,
+   "mcapToLiquidity": 4,
+   "historyDays": 181,
+   "change30d": -29.3,
+   "hold30Median": -20.6,
+   "hold30DownOver25": 50,
+   "mintAuthority": true,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 987.92,
+     "haircutPct": 1.21,
+     "route": [
+      "MetaDAO"
+     ]
+    },
+    "10000": {
+     "outUsd": 9716.17,
+     "haircutPct": 2.84,
+     "route": [
+      "MetaDAO",
+      "Omnipair"
+     ]
+    }
+   }
+  },
+  {
+   "id": "helium-mobile",
+   "symbol": "MOBILE",
+   "name": "Helium Mobile",
+   "mint": "mb1eu7TzEc71KxDpsmsKoucSSuuoGLv1drys1oP2jh6",
+   "marketCapUsd": 2491374,
+   "priceUsd": 0.00002809350215,
+   "totalReserveUsd": 116612.2598857659,
+   "volume24Usd": 4486.41768222044,
+   "pools": 20,
+   "top10Pct": 47.2922,
+   "mcapToLiquidity": 21,
+   "historyDays": 181,
+   "change30d": -17.2,
+   "hold30Median": -15,
+   "hold30DownOver25": 33,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 887.53,
+     "haircutPct": 11.25,
+     "route": [
+      "Whirlpool",
+      "Raydium",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 8240,
+     "haircutPct": 17.6,
+     "route": [
+      "Helium Network",
+      "Whirlpool",
+      "Raydium",
+      "BisonFi",
+      "Raydium CP"
+     ]
+    }
+   }
+  },
+  {
+   "id": "8-bit-coin",
+   "symbol": "COIN",
+   "name": "8-Bit Coin",
+   "mint": "3xvLSHrLcM7246X1vu34cM9gNX741kQrzqj6T2HhLvXp",
+   "marketCapUsd": 2429530,
+   "priceUsd": 0.00002430502436,
+   "totalReserveUsd": 67004.17931747953,
+   "volume24Usd": 32181.0106946617,
+   "pools": 20,
+   "top10Pct": 51.3287,
+   "mcapToLiquidity": 36,
+   "historyDays": 110,
+   "change30d": -10.8,
+   "hold30Median": -0.2,
+   "hold30DownOver25": 0,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 816.63,
+     "haircutPct": 18.34,
+     "route": [
+      "Meteora"
+     ]
+    },
+    "10000": {
+     "outUsd": 4004.85,
+     "haircutPct": 59.95,
+     "route": [
+      "Meteora"
+     ]
+    }
+   }
+  },
+  {
+   "id": "private-aviation-finance-token",
+   "symbol": "CINO",
+   "name": "Private Aviation Finance Token",
+   "mint": "BUUB7DpQT1mcTrs55oXawgEbxm5khAozsbmyhMdRpump",
+   "marketCapUsd": 2282890,
+   "priceUsd": 0.00228480213,
+   "totalReserveUsd": 66620.98555431022,
+   "volume24Usd": 561.4225438698,
+   "pools": 4,
+   "top10Pct": 81.7988,
+   "mcapToLiquidity": 34,
+   "historyDays": 182,
+   "change30d": -7.7,
+   "hold30Median": -18.7,
+   "hold30DownOver25": 39,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token",
+   "sells": {
+    "1000": {
+     "outUsd": 982.82,
+     "haircutPct": 1.72,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 8671.61,
+     "haircutPct": 13.28,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi",
+      "Meteora DLMM"
+     ]
+    }
+   }
+  },
+  {
+   "id": "barking-puppy",
+   "symbol": "BP",
+   "name": "Barking Puppy",
+   "mint": "3B1ijcocM5EDga6XxQ7JLW7weocQPWWjuhBYG8Vepump",
+   "marketCapUsd": 2171970,
+   "priceUsd": 0.002218782294,
+   "totalReserveUsd": 120653.22759302003,
+   "volume24Usd": 27131.904670384,
+   "pools": 20,
+   "top10Pct": 22.9356,
+   "mcapToLiquidity": 18,
+   "historyDays": 181,
+   "change30d": 23.6,
+   "hold30Median": -2,
+   "hold30DownOver25": 6,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 988.15,
+     "haircutPct": 1.18,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    },
+    "10000": {
+     "outUsd": 9160.43,
+     "haircutPct": 8.4,
+     "route": [
+      "Pump.fun Amm",
+      "BisonFi"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cartoon-money",
+   "symbol": "CBUCKS",
+   "name": "Cartoon Money",
+   "mint": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "marketCapUsd": 2113524,
+   "priceUsd": 0.002266132963,
+   "totalReserveUsd": 88447.49931667329,
+   "volume24Usd": 121272.429502654,
+   "pools": 13,
+   "top10Pct": 37.279,
+   "mcapToLiquidity": 24,
+   "historyDays": 68,
+   "change30d": -25.3,
+   "hold30Median": 290.6,
+   "hold30DownOver25": 11,
+   "mintAuthority": false,
+   "freezeAuthority": false,
+   "program": "spl-token-2022",
+   "sells": {
+    "1000": {
+     "outUsd": 975.66,
+     "haircutPct": 2.43,
+     "route": [
+      "Pump.fun Amm"
+     ]
+    },
+    "10000": {
+     "outUsd": 8858.08,
+     "haircutPct": 11.42,
+     "route": [
+      "Pump.fun Amm"
+     ]
+    }
+   }
+  }
+ ]
+}

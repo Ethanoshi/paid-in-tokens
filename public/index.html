@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paid in Tokens: what a token payment is really worth</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo">PiT</div>
+    <div>
+      <h1>Paid in Tokens</h1>
+      <p class="tag">A project offers you $5,000 in its token. What can you actually walk away with?</p>
+    </div>
+  </div>
+  <a class="attr" href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by CoinGecko API</a>
+</header>
+
+<nav class="tabs">
+  <button data-tab="offer" class="on">1. Check an offer</button>
+  <button data-tab="receipt">2. Check a payment I got</button>
+  <button data-tab="study">3. Study: 60 Solana tokens</button>
+</nav>
+
+<main>
+  <section id="tab-offer" class="tab on">
+    <form id="offer-form" class="card form">
+      <label>Token mint on Solana
+        <input id="mint" placeholder="Paste a token mint address" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="row">
+        <label class="grow">Offer
+          <div class="amount">
+            <select id="unit"><option value="usd">USD value</option><option value="tokens">Token amount</option></select>
+            <input id="amount" value="5000" inputmode="decimal">
+          </div>
+        </label>
+        <button type="submit" id="go">Check offer</button>
+      </div>
+      <div class="chips" id="examples"></div>
+    </form>
+    <div id="offer-out"></div>
+  </section>
+
+  <section id="tab-receipt" class="tab">
+    <form id="receipt-form" class="card form">
+      <label>Payment transaction signature
+        <input id="sig" placeholder="Paste the Solana tx signature of the payment" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="row">
+        <label class="grow">Your wallet (optional, if the tx paid several wallets)
+          <input id="owner" placeholder="Wallet address" autocomplete="off" spellcheck="false">
+        </label>
+        <button type="submit">Check payment</button>
+      </div>
+    </form>
+    <div id="receipt-out"></div>
+  </section>
+
+  <section id="tab-study" class="tab">
+    <div id="study-out"><div class="card muted">Loading study...</div></div>
+  </section>
+</main>
+
+<footer>
+  <p>Read-only. No wallet connection, no signing, no keys in the browser. Sell values are live Jupiter quotes, not executed trades. Not financial advice.</p>
+  <p>Market, pool, holder and price-history data: <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Data by CoinGecko API</a>. Onchain reads: Solana RPC. Quotes: Jupiter.</p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

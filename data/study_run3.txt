@@ -1,0 +1,64 @@
+study start 2026-12-12 22:07 JST
+solana-ecosystem coins: 1000 in mcap band: 480 eligible: 137 sampled: 60
+BP          $153M 1k: 0.32  10k: 0.75
+CARDS       $120M 1k: 0.24  10k: 0.61
+BC           $95M 1k: 0.06  10k: 0.79
+OZA          $88M 1k: 10.66  10k: 36.47
+JTO          $84M 1k: 0.83  10k: 2.51
+SKR          $63M 1k: 0.34  10k: 1.54
+FARTCOIN     $55M 1k: 0.58  10k: 0.79
+JELLYJELLY   $54M 1k: 0.53  10k: 0.99
+STONK        $42M 1k: 1.08  10k: 1.33
+PRIZE        $40M 1k: 0.13  10k: 1.53
+UNT          $38M 1k: 3.85  10k: 21.06
+BOME         $28M 1k: 0.01  10k: 0.24
+NYC          $25M 1k: 0.23  10k: 0.37
+POPCAT       $24M 1k: 0.61  10k: 1.31
+ZEREBRO      $23M 1k: 0.07  10k: 0.96
+ALCH         $22M 1k: 0.12  10k: 1.2
+TROLL        $20M 1k: 0.17  10k: 1
+ME           $18M 1k: 1.37  10k: 11.9
+CRED         $16M 1k: 0.97  10k: 1.53
+QKA          $15M 1k: No onchain USD price (no usable Solana pool)  10k: No onchain USD price (no usable Solana pool)
+KLED         $13M 1k: 0.86  10k: 2.34
+ACT          $12M 1k: 0.65  10k: 2.06
+GIGA         $11M 1k: 0.67  10k: 2.59
+$CWIF        $11M 1k: 9.52  10k: 16.31
+TNSR         $11M 1k: No routes found  10k: No routes found
+IDLE         $10M 1k: 1.15  10k: 6.61
+PRL          $10M 1k: 17.82  10k: 68.55
+GOAT         $10M 1k: 0.69  10k: 2.59
+MNDE          $9M 1k: 0.21  10k: 0.86
+GRIFFAIN      $8M 1k: 0.65  10k: 2.22
+SAVE          $7M 1k: 5.53  10k: 31.92
+LAYER         $7M 1k: 11.5  10k: The route plan does not consume all the amount, please lower your amount
+BERT          $7M 1k: 0.35  10k: 3.21
+VINE          $7M 1k: 0.66  10k: 2.16
+ACS           $7M 1k: 26.94  10k: No routes found
+SWARMS        $6M 1k: 0.64  10k: 2.34
+SLERF         $6M 1k: 0.4  10k: 0.58
+SMOLE         $5M 1k: -0.04  10k: 0.16
+BLACKCOIN     $5M 1k: 2.02  10k: 12.77
+WOLF          $5M 1k: 0.41  10k: 2.76
+SOLO          $4M 1k: -0.05  10k: 0.73
+UFD           $4M 1k: 0.8  10k: 3.44
+ETCHY         $4M 1k: 0.25  10k: 4.26
+PRCL          $4M 1k: 15.8  10k: No routes found
+AISM          $4M 1k: 5.46  10k: 16.92
+SCS           $4M 1k: 2  10k: 3.23
+BATON         $3M 1k: -1.7  10k: 2.19
+XERIS         $3M 1k: 1.44  10k: 11.2
+BANKROLL      $3M 1k: 1.34  10k: 9.84
+UMBRA         $3M 1k: 1.24  10k: 2.9
+PUNCH         $3M 1k: 1.49  10k: 4.29
+GBACK         $3M 1k: 2.16  10k: 14.38
+PURPE         $3M 1k: 1.3  10k: 7.3
+DADDY         $3M 1k: 0.78  10k: 4.71
+AVICI         $3M 1k: 1.24  10k: 2.87
+MOBILE        $2M 1k: 11.25  10k: 17.6
+COIN          $2M 1k: 18.27  10k: 59.93
+CINO          $2M 1k: 1.69  10k: 13.25
+BP            $2M 1k: 1.14  10k: 8.37
+CBUCKS        $2M 1k: 2.42  10k: 11.42
+SUMMARY {"tokens":60,"analyzed":60,"errors":0,"median1kHaircut":0.82,"median10kHaircut":2.59,"over2pct10k":36,"over5pct10k":18,"over10pct10k":14,"noRoute10k":5,"medianMcapToLiquidity":23,"mintAuthorityLive":11,"freezeAuthorityLive":4,"medianHold30":-6.1,"down30d":40,"with30dChange":53,"bands":[{"label":"$2M-$10M","tokens":33,"median10kHaircut":3.85,"over5":12,"noRoute":3},{"label":"$10M-$50M","tokens":19,"median10kHaircut":1.53,"over5":5,"noRoute":2},{"label":"$50M-$200M","tokens":8,"median10kHaircut":0.89,"over5":1,"noRoute":0}]}
+study done 2026-12-12 22:09 JST

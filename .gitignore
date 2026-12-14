@@ -1,0 +1,17 @@
+.env
+node_modules/
+data/cache/
+data/*.log
+data/*.pid
+# Ethan's X drafts stay out of the public repo
+posts.md
+videos/frames1/
+videos/frames1.txt
+videos/frames2/
+videos/frames2.txt
+videos/frames3/
+videos/frames3.txt
+# Video production files: kept locally, not in the public repo (videos are on the X posts)
+videos/
+posts_v2_detailed.md
+*.bundle
